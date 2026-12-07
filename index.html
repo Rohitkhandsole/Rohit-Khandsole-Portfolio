@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rohit Khandsole | Data Analyst, Business Analyst &amp; Data Scientist</title>
+    <meta
+      name="description"
+      content="Explore Rohit Khandsole's professional portfolio featuring business analytics, data science, Python, SQL, Power BI, machine learning projects, certifications and internship experience."
+    />
+    <meta name="author" content="Rohit Khandsole" />
+    <meta name="theme-color" content="#050816" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Rohit Khandsole | Data Analyst, Business Analyst &amp; Data Scientist"
+    />
+    <meta
+      property="og:description"
+      content="Explore Rohit Khandsole's professional portfolio featuring business analytics, data science, Python, SQL, Power BI, machine learning projects, certifications and internship experience."
+    />
+    <meta property="og:image" content="./assets/images/og-preview.png" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Rohit Khandsole | Data Analyst, Business Analyst &amp; Data Scientist"
+    />
+    <meta
+      name="twitter:description"
+      content="Explore Rohit Khandsole's professional portfolio featuring business analytics, data science, Python, SQL, Power BI, machine learning projects, certifications and internship experience."
+    />
+    <meta name="twitter:image" content="./assets/images/og-preview.png" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Google Fonts (gracefully falls back to system fonts when offline) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (Person) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Rohit Khandsole",
+        "jobTitle": "Data Analyst | Business Analyst | Data Scientist",
+        "description": "MBA Business Analytics graduate with hands-on internship experience in Data Science and Business Analysis.",
+        "email": "mailto:rohitkhandsole@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Pune",
+          "addressRegion": "Maharashtra",
+          "addressCountry": "India"
+        },
+        "alumniOf": [
+          {
+            "@type": "EducationalOrganization",
+            "name": "MGM Institute of Management and Research"
+          },
+          {
+            "@type": "EducationalOrganization",
+            "name": "SB College of Arts and Commerce"
+          }
+        ],
+        "sameAs": [
+          "https://github.com/Rohitkhandsole",
+          "https://linkedin.com/in/Rohit-Khandsole"
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('rk-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#050816] dark:text-[#F8FAFC] antialiased selection:bg-cyan-400/30 selection:text-cyan-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
